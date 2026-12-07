@@ -1,0 +1,21 @@
+Create a 5-slide PowerPoint presentation outline on the topic "Machine Learning" for a college club presentation.
+
+Requirements:
+
+- Create exactly 5 slides.
+- Give each slide a clear and attractive title.
+- Include exactly 4 key points on each slide.
+- Use simple English that college students can easily understand.
+- Keep the points short, clear, and informative.
+- Include real-life examples wherever possible.
+- Make the presentation interesting and engaging.
+
+Slide Structure:
+
+1. Introduction to Machine Learning – Meaning, definition, basic concept, importance.
+2. Types of Machine Learning – Supervised, Unsupervised, Semi-supervised, Reinforcement Learning.
+3. How Machine Learning Works – Data collection, data training, model testing, predictions.
+4. Applications of Machine Learning – Healthcare, education, banking, entertainment.
+5. Advantages and Conclusion – Benefits, automation, future opportunities, final message.
+
+Output format: Slide number, slide title, and exactly 4 bullet points for each slide.
