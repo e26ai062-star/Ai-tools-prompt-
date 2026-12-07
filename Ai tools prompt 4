@@ -1,0 +1,12 @@
+Write a Java program to check whether a given word is a Palindrome or not.
+
+Requirements:
+
+1. Take a word as input from the user.
+2. Reverse the word using a loop.
+3. Compare the original word with the reversed word.
+4. If both words are equal, print "Palindrome".
+5. Otherwise, print "Not a Palindrome".
+6. Include clear comments on every line of the Java code to explain what each statement does.
+7. Use simple Java concepts suitable for beginners.
+8. Include the complete Java program, sample input, sample output, and a short explanation.
